@@ -127,11 +127,11 @@ const config = {
             items: [
               {
                 label: 'GitHub',
-                href: 'https://github.com/your-username/ai-humanoid-robotics',
+                href: 'https://github.com/qasimmemonn',
               },
               {
                 label: 'Project Constitution',
-                href: 'https://github.com/your-username/ai-humanoid-robotics/blob/main/CLAUDE.md',
+                href: 'https://github.com/qasimmemonn/physical-ai-humanoid-robotics/blob/master/.specify/memory/constitution.md',
               },
             ],
           },
